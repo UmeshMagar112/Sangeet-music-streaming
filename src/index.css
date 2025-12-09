@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* src/index.css */
+body { font-family: sans-serif; margin: 0; padding: 0; }
+.navbar { display: flex; gap: 1rem; padding: 1rem; background: #222; color: #fff; }
+.navbar input { padding: 0.5rem; }
+.song-list { display: flex; flex-wrap: wrap; gap: 1rem; }
+.song-card { cursor: pointer; width: 150px; }
+.song-card img { width: 100%; border-radius: 8px; }
+.player { position: fixed; bottom: 0; left: 0; width: 100%; background: #333; color: #fff; display: flex; align-items: center; padding: 1rem; gap: 1rem; }
